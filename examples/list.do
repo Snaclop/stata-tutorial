@@ -1,7 +1,6 @@
 version 17
 set more off
-* describe、list 与 count
+* list：查看观测内容
 sysuse auto, clear
-describe
 list make price mpg in 1/5, noobs
-count if missing(rep78)
+list make rep78 if missing(rep78), noobs

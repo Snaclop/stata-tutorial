@@ -13,7 +13,10 @@
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/open-data.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/excel-import.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/save-export.html</loc></url>
-  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/describe-list.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/describe.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/list.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/count.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/codebook.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/summarize.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/tabulate.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/tabstat.html</loc></url>
@@ -24,16 +27,15 @@
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/format.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/labels.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/notes.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/tostring.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/destring.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/strings.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/missing-diagnostics.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/drop-keep.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/duplicates.html</loc></url>
-  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/validation.html</loc></url>
-  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/generate-replace.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/generate.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/replace.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/math.html</loc></url>
-  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/logic.html</loc></url>
-  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/dummy.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/recode.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/egen-summary.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/egen-row.html</loc></url>
@@ -44,6 +46,7 @@
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/indexing.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/merge.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/append.html</loc></url>
+  <url><loc>https://snaclop.github.io/stata-tutorial/lessons/reshape.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/collapse.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/preserve.html</loc></url>
   <url><loc>https://snaclop.github.io/stata-tutorial/lessons/macros.html</loc></url>

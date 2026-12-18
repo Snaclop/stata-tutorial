@@ -1,13 +1,11 @@
 version 17
 set more off
-* duplicates：发现重复并谨慎去重
-sysuse auto, clear
-keep make price foreign
-keep in 1/5
-tempfile first_five
-save "`first_five'"
-append using "`first_five'"
+* duplicates 与 isid：检查重复与唯一标识
+use "auto-duplicates.dta", clear
 duplicates report
+capture noisily isid make
+duplicates examples make
+duplicates list make
 duplicates tag make price foreign, generate(duplicate_count)
 list, noobs
 duplicates drop
